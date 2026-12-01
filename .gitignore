@@ -1,0 +1,23 @@
+# Secrets & Local Environment
+.env
+.env.*
+!.env.example
+
+# Runtime Storage & User Data
+storage/logs/*.log
+storage/backups/*.sql
+storage/cache/*
+!storage/cache/.gitkeep
+storage/ratelimit/*
+!storage/ratelimit/.gitkeep
+storage/uploads/resumes/*
+!storage/uploads/resumes/.gitkeep
+storage/.installed.lock
+public_html/uploads/media/*
+!public_html/uploads/media/.gitkeep
+
+# Build & Vendor Artifacts
+/dist/
+/vendor/
+/node_modules/
+/tests/last_report.json

@@ -1,0 +1,2 @@
+# Deny all direct HTTP access if storage is accidentally placed under web root
+Require all denied

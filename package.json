@@ -1,0 +1,12 @@
+{
+  "name": "nexora-technologies-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Frontend build pipeline and browser verification suite for Nexora Technologies Private Limited",
+  "scripts": {
+    "build:css": "node scripts/build-assets.mjs",
+    "build": "node scripts/build-assets.mjs",
+    "package": "php scripts/package-cpanel.php"
+  },
+  "devDependencies": {}
+}
