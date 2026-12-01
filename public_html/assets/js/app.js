@@ -45,7 +45,7 @@
       });
       item.classList.toggle('open', !wasOpen);
       trigger.setAttribute('aria-expanded', String(!wasOpen));
-      if (window.innerWidth <= 860) e.preventDefault();
+      if (window.innerWidth <= 1024) e.preventDefault();
     });
   });
 
